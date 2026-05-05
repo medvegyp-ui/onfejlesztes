@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Self Growth Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 Self Growth Journal</h1>
+    <p class="subtitle">Önreflexió & sémák követése</p>
+
+    <div class="card">
+      <label>Gondolataid</label>
+      <textarea id="text" placeholder="Írd le..."></textarea>
+
+      <label>Hangulat (1-10)</label>
+      <input type="range" id="mood" min="1" max="10" value="5">
+      <div id="moodValue">5</div>
+
+      <label>Sémák</label>
+      <div class="schemas">
+        <label><input type="checkbox" value="elhagyatottság"> Elhagyatottság</label>
+        <label><input type="checkbox" value="perfekcionizmus"> Perfekcionizmus</label>
+        <label><input type="checkbox" value="megfelelés"> Megfelelés</label>
+        <label><input type="checkbox" value="érzelmi hiány"> Érzelmi hiány</label>
+      </div>
+
+      <button onclick="saveEntry()">Mentés</button>
+    </div>
+
+    <h2>📜 Előzmények</h2>
+    <div id="history"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
